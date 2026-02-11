@@ -1,0 +1,17 @@
+{
+  "name": "mohamed_elkot-cs45-mon-thurs-5pm-8pm-assignment_5-01070725253",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node .",
+    "start:dev": "node --watch ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.16.3"
+  }
+}
